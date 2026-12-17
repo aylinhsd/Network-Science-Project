@@ -1,0 +1,17 @@
+{
+    "Dahmer": {
+        "subreddits": ["DahmerNetflix"],
+        "keywords": ["Dahmer", "Jeffrey Dahmer"],
+        "start_date": "2022-09-21",
+        "end_date": "2022-12-21",
+        "target_comments": 2000
+    },
+    "Black Bird": {
+        "subreddits": ["BlackBirdAppleTV"],
+        "keywords": ["Black Bird", "Larry Hall", "Jimmy Keene"],
+        "start_date": "2022-07-08",
+        "end_date": "2022-10-08",
+        "target_comments": 2000
+    }
+}
+
